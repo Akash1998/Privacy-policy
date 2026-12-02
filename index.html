@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Neon Starfighter</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --surface: #131a2a;
+      --surface-alt: #1a2336;
+      --text: #e2e8f0;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-glow: rgba(56, 189, 248, 0.15);
+      --border: #263248;
+      --badge-bg: rgba(56, 189, 248, 0.12);
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f1f5f9;
+        --surface: #ffffff;
+        --surface-alt: #f8fafc;
+        --text: #1e293b;
+        --text-muted: #475569;
+        --accent: #0284c7;
+        --accent-glow: rgba(2, 132, 199, 0.08);
+        --border: #e2e8f0;
+        --badge-bg: #e0f2fe;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      margin: 0;
+      padding: 24px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .header-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 24px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      font-size: 1.9rem;
+      line-height: 1.25;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      font-size: 0.92rem;
+    }
+
+    .meta-item span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .meta-item strong, .meta-item code {
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 28px;
+      margin-bottom: 24px;
+    }
+
+    .toc-title {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin: 0 0 10px;
+      font-weight: 700;
+    }
+
+    .toc ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 6px 16px;
+      font-size: 0.92rem;
+    }
+
+    .content-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    }
+
+    section {
+      padding-bottom: 24px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      margin: 0 0 12px;
+      color: var(--accent);
+    }
+
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 12px; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 12px;
+      border: 1px solid var(--border);
+    }
+
+    th {
+      background: var(--surface-alt);
+      font-weight: 600;
+    }
+
+    .callout {
+      background: var(--accent-glow);
+      border-left: 4px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 0 10px 10px 0;
+      margin: 14px 0;
+      font-size: 0.94rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header-card">
+      <div class="badge">Google Play Compliance & Transparency</div>
+      <h1>Privacy Policy for Neon Starfighter</h1>
+      <p style="color: var(--text-muted); margin-bottom: 20px;">
+        This Privacy Policy explains how information is handled when you play <strong>Neon Starfighter</strong> on Android devices.
+      </p>
+      <div class="meta-grid">
+        <div class="meta-item">
+          <span>Effective Date</span>
+          <strong>December 2, 2026</strong>
+        </div>
+        <div class="meta-item">
+          <span>Developer</span>
+          <strong>Akash Prasad</strong>
+        </div>
+        <div class="meta-item">
+          <span>App Package ID</span>
+          <code>com.neonstarfighter.overdrive</code>
+        </div>
+        <div class="meta-item">
+          <span>Support Email</span>
+          <strong><a href="mailto:akashprasadjan@gmail.com">akashprasadjan@gmail.com</a></strong>
+        </div>
+      </div>
+    </div>
+
+    <nav class="toc" aria-label="Table of Contents">
+      <div class="toc-title">Quick Navigation</div>
+      <ul>
+        <li><a href="#overview">1. Overview & Summary</a></li>
+        <li><a href="#local-data">2. Local Gameplay Data</a></li>
+        <li><a href="#third-party">3. Advertising & Third-Party SDKs</a></li>
+        <li><a href="#data-safety">4. Google Play Data Safety Summary</a></li>
+        <li><a href="#permissions">5. Android Device Permissions</a></li>
+        <li><a href="#privacy-rights">6. Your Privacy Rights & Ad Controls</a></li>
+        <li><a href="#children">7. Children's Privacy</a></li>
+        <li><a href="#security">8. Security, Retention & Deletion</a></li>
+        <li><a href="#changes">9. Updates & Contact Information</a></li>
+      </ul>
+    </nav>
+
+    <main class="content-card">
+      <section id="overview">
+        <h2>1. Overview & Summary</h2>
+        <p>
+          <strong>Neon Starfighter</strong> is an offline-capable, free-to-play arcade space shooter developed by Akash Prasad ("we," "our," or "us"). We design our games with data minimization in mind:
+        </p>
+        <div class="callout">
+          <strong>Key Takeaway:</strong> We do not require user accounts, logins, or registration, and we do not operate private backend servers to store your personal information.
+        </div>
+      </section>
+
+      <section id="local-data">
+        <h2>2. Local Gameplay Data (Stored Only on Your Device)</h2>
+        <p>
+          To ensure your game works seamlessly, Neon Starfighter saves your game state directly on your Android device's internal app storage. This includes:
+        </p>
+        <ul>
+          <li>In-game currency (coins), unlocked levels/stages, and spacecraft upgrades</li>
+          <li>High scores, mission completion status, and achievement progress</li>
+          <li>User preferences (sound effects, background music, control sensitivity, and FPS/graphics settings)</li>
+        </ul>
+        <p>
+          This data never leaves your device unless you utilize Android's built-in system backup feature tied to your personal Google account.
+        </p>
+      </section>
+
+      <section id="third-party">
+        <h2>3. Advertising & Third-Party Services</h2>
+        <p>
+          To keep Neon Starfighter free to play, the app integrates <strong>Google AdMob</strong> (Google Mobile Ads SDK) to serve banner, interstitial, and optional rewarded video ads, alongside standard <strong>Google Play Services</strong> runtime libraries.
+        </p>
+        <p>
+          When an ad is requested or displayed, Google and its certified advertising partners may automatically collect and process certain technical data:
+        </p>
+        <ul>
+          <li><strong>Device & Account Identifiers:</strong> Google Advertising ID (AAID), App Set ID, device model, OS version, screen resolution, and language settings.</li>
+          <li><strong>Approximate Location:</strong> IP address used to infer country/region for localized ad delivery, tax/regulatory compliance, and invalid traffic prevention.</li>
+          <li><strong>App Activity & Diagnostics:</strong> Ad impressions, clicks, rewarded video completions, app launch performance, and SDK crash logs.</li>
+        </ul>
+        <p>
+          Review how Google processes data in partner apps:
+        </p>
+        <ul>
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy & Terms</a></li>
+          <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from apps that use our services</a></li>
+          <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Google AdMob Policies & Restrictions</a></li>
+        </ul>
+      </section>
+
+      <section id="data-safety">
+        <h2>4. Google Play Data Safety Summary</h2>
+        <p>
+          For transparency, the table below summarizes how data categories are handled within the app:
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Data Category</th>
+              <th>Collected / Shared</th>
+              <th>Purpose & Handling</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Personal Info (Name, Email, Phone)</td>
+              <td>No</td>
+              <td>Not collected or requested by the game.</td>
+            </tr>
+            <tr>
+              <td>Approximate Location (via IP)</td>
+              <td>Yes (by AdMob SDK)</td>
+              <td>Fraud prevention, analytics, and regional ad serving.</td>
+            </tr>
+            <tr>
+              <td>Device or Other IDs (Advertising ID)</td>
+              <td>Yes (by AdMob SDK)</td>
+              <td>Ad personalization, frequency capping, and attribution.</td>
+            </tr>
+            <tr>
+              <td>App Interactions & Crash Logs</td>
+              <td>Yes (by AdMob / Play)</td>
+              <td>Ad performance measurement and app stability diagnostics.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="permissions">
+        <h2>5. Android Device Permissions</h2>
+        <p>
+          Neon Starfighter requests only the minimum Android permissions required to run and display ads:
+        </p>
+        <ul>
+          <li><code>INTERNET</code> & <code>ACCESS_NETWORK_STATE</code>: Required to check connectivity and load advertisements.</li>
+          <li><code>com.google.android.gms.permission.AD_ID</code>: Required by Google Mobile Ads SDK to access the Android Advertising ID on Android 12+ devices.</li>
+        </ul>
+        <p>
+          We do <strong>not</strong> request access to your camera, microphone, contacts, precise GPS location, or external storage files.
+        </p>
+      </section>
+
+      <section id="privacy-rights">
+        <h2>6. Your Privacy Rights & Ad Controls (GDPR / CCPA)</h2>
+        <p>
+          Depending on your region (including the European Economic Area, UK, Switzerland, and California/US states), you have rights regarding your personal data, including the right to opt out of personalized advertising and data sharing for cross-context behavioral advertising.
+        </p>
+        <ul>
+          <li><strong>In-App Consent (EEA/UK/US):</strong> Where required by law, a Google User Messaging Platform (UMP) consent prompt is presented on first launch allowing you to manage or withdraw ad personalization consent.</li>
+          <li><strong>Android System Controls:</strong> You can opt out of personalized ads or reset/delete your Advertising ID anytime via <strong>Android Settings → Google → Ads</strong> (or <strong>Settings → Privacy → Ads</strong>).</li>
+          <li><strong>Offline Play:</strong> Core gameplay remains accessible even when your device is offline.</li>
+        </ul>
+      </section>
+
+      <section id="children">
+        <h2>7. Children's Privacy</h2>
+        <p>
+          Neon Starfighter is designed for general audiences aged <strong>13 and older</strong> and is not directed to children under the age of 13 (or the equivalent minimum age in your jurisdiction). We do not knowingly collect personal information from children. If you are a parent or guardian and believe your child has provided personal data through third-party ad services, please contact us immediately so we can assist you.
+        </p>
+      </section>
+
+      <section id="security">
+        <h2>8. Data Security, Retention & Deletion</h2>
+        <ul>
+          <li><strong>Encryption in Transit:</strong> All network requests made by the Google Mobile Ads SDK are encrypted using HTTPS/TLS.</li>
+          <li><strong>No Developer Database:</strong> Because we do not maintain external user databases, we retain zero personal gameplay records on our servers.</li>
+          <li><strong>How to Delete Your Data:</strong> You can permanently erase all local game data at any time by clearing the app's storage in <strong>Android Settings → Apps → Neon Starfighter → Storage → Clear Data</strong>, or by uninstalling the app.</li>
+        </ul>
+      </section>
+
+      <section id="changes">
+        <h2>9. Changes to This Policy & Contact Us</h2>
+        <p>
+          We may update this Privacy Policy periodically to reflect updates to the game, SDKs, or legal requirements. Any revisions will be published on this page with an updated Effective Date.
+        </p>
+        <p>
+          If you have any questions, privacy requests, or concerns, please contact the developer directly:
+        </p>
+        <p>
+          <strong>Developer:</strong> Akash Prasad<br>
+          <strong>Email:</strong> <a href="mailto:akashprasadjan@gmail.com">akashprasadjan@gmail.com</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 Akash Prasad • Neon Starfighter (<code>com.neonstarfighter.overdrive</code>)
+    </footer>
+  </div>
+</body>
+</html>
